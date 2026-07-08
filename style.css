@@ -1,0 +1,147 @@
+* {
+    margin: 0px;
+    padding: 0px;
+}
+
+img {
+    max-width: 100%;
+}
+
+.color-name {
+    color: green;
+}
+
+.container {
+    max-width: 1000px;
+    margin: auto;
+
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 0px;
+}
+
+ul {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    gap: 13px;
+}
+
+ul li a {
+    text-decoration: none;
+
+}
+
+.btn {
+    background-color: green;
+    padding: 3px 4px;
+    border-radius: 5px;
+    font-size: 15px;
+    font-weight: bold;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+.outline-btn {
+    background-color: white;
+    padding: 3px 4px;
+    border-radius: 5px;
+    font-size: 15px;
+    font-weight: bold;
+    color: green;
+    border: 1px solid green;
+    cursor: pointer;
+}
+
+.hero-parent-bg {
+    background-color: rgb(225, 247, 225);
+}
+
+.hero-parent {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.hero-left p-1 {
+    font-size: 20px;
+    font-weight: 700;
+}
+
+.hero-left h2 {
+    font-weight: bold;
+    font-size: 37px;
+}
+
+.button-margin {
+    margin-top: 11px;
+
+}
+
+.about-parent {
+    background-color: rgb(225, 247, 225);
+    margin: 70px auto;
+    border-radius: 13px;
+    padding: 80px;
+    text-align: center;
+}
+
+.about-parent p {
+    margin: 10px 0;
+}
+
+.about-box-parent {
+    display: flex;
+    justify-content: space-between;
+    gap: 5px;
+}
+
+.what-i-do-parent {
+    margin: 50px auto;
+    text-align: center;
+}
+
+.what-i-do-card-container {
+    display: flex;
+    margin-top: 20px;
+    justify-content: space-between;
+    gap: 7px;
+    text-align: left;
+}
+
+.what-i-do-card-container p {
+    color: gray;
+}
+
+.resume h2{
+    text-align: center;
+    
+   
+}
+.resume{
+    margin: 50px auto;
+   padding: 15px;
+}
+.div-1 {
+  display: flex;
+ padding: 50px;
+
+ 
+
+ 
+}
+.edu h4{
+    padding: 10px 0;
+}
+.my-amazing-parent{
+    text-align: center;
+}
+
+
+
+
